@@ -12,18 +12,18 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.eduardo-lucas-dev.com"),
-  title: "Eduardo Lucas – Senior Python Engineer & Data Architect",
+  metadataBase: new URL("http://localhost:3000"),
+  title: "Fernando Gnoatto – Full-stack Developer | Java · Spring Boot · Flutter",
   description:
-    "Senior Python/Django Developer with 25+ years of enterprise IT experience. Specialising in scalable APIs, ERP modernisation, and data architecture.",
-  keywords: ["Python", "Django", "Data Architect", "Software Engineer", "Brazil", "Eduardo Lucas"],
-  authors: [{ name: "Eduardo Lucas" }],
+    "Full-stack Developer especializado em Java, Spring Boot, Flutter e integrações empresariais. Experiência em sistemas de grande porte, SAP e deploy em produção.",
+  keywords: ["Java", "Spring Boot", "Flutter", "Full-stack", "Developer", "Fernando Gnoatto", "Brasil"],
+  authors: [{ name: "Fernando Gnoatto" }],
   openGraph: {
-    title: "Eduardo Lucas – Senior Python Engineer & Data Architect",
+    title: "Fernando Gnoatto – Full-stack Developer",
     description:
-      "Senior Python/Django Developer with 25+ years of enterprise IT experience.",
+      "Full-stack Developer especializado em Java, Spring Boot, Flutter e integrações empresariais.",
     type: "website",
-    url: "https://www.eduardo-lucas-dev.com",
+    url: "http://localhost:3000",
   },
 };
 

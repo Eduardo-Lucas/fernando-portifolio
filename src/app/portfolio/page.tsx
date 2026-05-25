@@ -2,42 +2,42 @@ import AnimatedSection from "@/components/AnimatedSection";
 import { Rocket, Code2, Database, Layers, ExternalLink, GitBranch } from "lucide-react";
 
 export const metadata = {
-  title: "Portfolio – Eduardo Lucas",
-  description: "Projects and work by Eduardo Lucas — Senior Python/Django Developer.",
+  title: "Portfólio – Fernando Gnoatto",
+  description: "Projetos e trabalhos de Fernando Gnoatto — Full-stack Developer especializado em Java, Spring Boot e Flutter.",
 };
 
 const placeholders = [
   {
-    title: "ERP Integration Platform",
-    desc: "Modernised a legacy Oracle ERP with a Python/Django REST API layer, enabling real-time data sync across 5 business units.",
-    tags: ["Python", "Django", "Oracle", "REST API", "Docker"],
+    title: "API Gateway de Integrações Empresariais",
+    desc: "Desenvolvimento de camada de integração entre sistemas legados Java, SAP e Omie via Spring Boot RESTful — garantindo continuidade operacional e sincronização em tempo real.",
+    tags: ["Java", "Spring Boot", "SAP", "Omie", "REST API", "Docker"],
     icon: Database,
     color: "accent",
-    status: "Case Study Coming Soon",
+    status: "Case Study em Breve",
   },
   {
-    title: "Tax Automation Engine",
-    desc: "Built core calculation and reporting modules for a tax-tech SaaS serving Brazilian enterprises, reducing processing time by 70%.",
-    tags: ["Python", "Django", "PostgreSQL", "Celery", "AWS"],
-    icon: Code2,
-    color: "violet",
-    status: "Case Study Coming Soon",
-  },
-  {
-    title: "Data Architecture Blueprint",
-    desc: "Designed end-to-end data architecture for a manufacturing company — from SCADA ingestion to BI dashboards, with full compliance layer.",
-    tags: ["Data Architecture", "PostgreSQL", "Python", "AWS", "Airflow"],
-    icon: Layers,
-    color: "accent",
-    status: "Case Study Coming Soon",
-  },
-  {
-    title: "Fitness Platform APIs",
-    desc: "Developed backend APIs for a US-based fitness platform (HelloGym, Minnesota) — user management, scheduling, and payments.",
-    tags: ["Python", "Django REST", "PostgreSQL", "International"],
+    title: "App Mobile Corporativo (Flutter)",
+    desc: "Manutenção e evolução de aplicativo Flutter para operações de campo — novas funcionalidades, correção de bugs e integração com APIs de back-end Spring Boot.",
+    tags: ["Flutter", "Dart", "REST API", "Mobile", "Enterprise"],
     icon: Rocket,
     color: "violet",
-    status: "Case Study Coming Soon",
+    status: "Case Study em Breve",
+  },
+  {
+    title: "Módulo ERP com Java + JSF",
+    desc: "Desenvolvimento de novos módulos para sistema legado utilizando Spring Web e Java Server Faces — do levantamento de requisitos ao deploy em produção.",
+    tags: ["Java", "Spring Web", "JSF", "PostgreSQL", "WildFly"],
+    icon: Layers,
+    color: "accent",
+    status: "Case Study em Breve",
+  },
+  {
+    title: "Plataforma Web com Next.js",
+    desc: "Desenvolvimento de interface moderna com Next.js e Shadcn/UI para exposição de APIs Spring Boot — design responsivo, acessibilidade e alto desempenho.",
+    tags: ["Next.js", "Shadcn/UI", "TypeScript", "Spring Boot", "PostgreSQL"],
+    icon: Code2,
+    color: "violet",
+    status: "Case Study em Breve",
   },
 ];
 
@@ -48,13 +48,13 @@ export default function PortfolioPage() {
 
         {/* Header */}
         <AnimatedSection className="mb-16 text-center">
-          <span className="chip mb-4 inline-block">Work</span>
+          <span className="chip mb-4 inline-block">Trabalhos</span>
           <h1 className="text-5xl md:text-6xl font-black tracking-tighter mb-6">
-            <span className="gradient-text">Portfolio</span>
+            <span className="gradient-text">Portfólio</span>
           </h1>
           <p className="max-w-2xl mx-auto text-muted text-lg leading-relaxed">
-            Selected projects from 25+ years of enterprise development.
-            Detailed case studies are being prepared — check back soon.
+            Projetos selecionados da minha trajetória como desenvolvedor full-stack.
+            Os case studies detalhados estão sendo preparados — volte em breve.
           </p>
         </AnimatedSection>
 
@@ -63,8 +63,8 @@ export default function PortfolioPage() {
           <div className="glass rounded-xl p-5 flex items-center gap-4 border border-accent/20 max-w-xl mx-auto">
             <div className="w-2.5 h-2.5 rounded-full bg-accent animate-pulse-glow flex-shrink-0" />
             <p className="text-sm text-muted">
-              <span className="text-ink font-semibold">Portfolio in progress.</span>{" "}
-              Detailed case studies with architecture diagrams and results will be published here.
+              <span className="text-ink font-semibold">Portfólio em construção.</span>{" "}
+              Cases detalhados com arquitetura e resultados serão publicados aqui em breve.
             </p>
           </div>
         </AnimatedSection>
@@ -138,12 +138,12 @@ export default function PortfolioPage() {
 
         {/* CTA */}
         <AnimatedSection className="text-center">
-          <p className="text-muted mb-4">Have a project in mind?</p>
+          <p className="text-muted mb-4">Tem um projeto em mente?</p>
           <a
-            href="mailto:eduardolucas40@gmail.com"
+            href="mailto:fernn65@hotmail.com"
             className="inline-flex items-center gap-2 px-6 py-3 bg-accent text-bg font-semibold rounded hover:bg-accent-dim transition-colors"
           >
-            Let&apos;s talk
+            Vamos conversar
             <ExternalLink size={14} />
           </a>
         </AnimatedSection>

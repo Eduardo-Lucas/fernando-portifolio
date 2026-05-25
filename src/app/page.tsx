@@ -1,7 +1,6 @@
 import Hero from "@/components/Hero";
 import AnimatedSection from "@/components/AnimatedSection";
 import LinkedInIcon from "@/components/LinkedInIcon";
-import GitHubIcon from "@/components/GitHubIcon";
 import Link from "next/link";
 import { blogPosts } from "@/data/blog";
 import { skillGroups } from "@/data/skills";
@@ -23,7 +22,7 @@ export default function HomePage() {
           <AnimatedSection className="text-center mb-14">
             <span className="chip mb-4 inline-block">Expertise</span>
             <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-ink">
-              What I Build
+              O Que Construo
             </h2>
           </AnimatedSection>
 
@@ -31,21 +30,21 @@ export default function HomePage() {
             {[
               {
                 num: "01",
-                title: "Backend Systems",
-                desc: "Scalable, production-grade APIs and services using Python, Django, FastAPI, and PostgreSQL. From microservices to monoliths done right.",
-                tags: ["Python", "Django", "FastAPI", "PostgreSQL"],
+                title: "Backend & APIs",
+                desc: "APIs RESTful robustas e escaláveis com Java e Spring Boot. De microsserviços a sistemas monolíticos legados — entrego com qualidade e segurança em produção.",
+                tags: ["Java", "Spring Boot", "REST API", "PostgreSQL"],
               },
               {
                 num: "02",
-                title: "Data Architecture",
-                desc: "End-to-end data pipelines, warehouse design, and governance strategies for enterprises that need traceability and compliance.",
-                tags: ["Data Modeling", "PostgreSQL", "AWS", "Airflow"],
+                title: "Mobile com Flutter",
+                desc: "Aplicativos cross-platform de alta performance para iOS e Android usando Flutter e Dart. Novas funcionalidades, correção de bugs e integração com APIs corporativas.",
+                tags: ["Flutter", "Dart", "iOS", "Android"],
               },
               {
                 num: "03",
-                title: "ERP Modernisation",
-                desc: "Replacing or wrapping legacy Oracle/SAP ERP systems with modern Python stacks — without losing 20 years of business logic.",
-                tags: ["Oracle", "SAP", "Django", "Integration"],
+                title: "Integrações Empresariais",
+                desc: "Conexão entre sistemas críticos de negócio: SAP, Omie, ERP legado e soluções modernas. Do mapeamento de requisitos ao deploy em produção.",
+                tags: ["SAP", "Omie", "Docker", "Enterprise"],
               },
             ].map((item) => (
               <AnimatedSection key={item.num}>
@@ -71,8 +70,8 @@ export default function HomePage() {
       <section className="py-16 border-t border-white/5 overflow-hidden">
         <div className="max-w-6xl mx-auto px-6">
           <AnimatedSection className="text-center mb-10">
-            <span className="chip mb-4 inline-block">Tech Stack</span>
-            <h2 className="text-3xl font-black tracking-tighter text-ink">Core Skills</h2>
+            <span className="chip mb-4 inline-block">Stack Técnico</span>
+            <h2 className="text-3xl font-black tracking-tighter text-ink">Habilidades Core</h2>
           </AnimatedSection>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {skillGroups.slice(0, 8).map((group, i) => (
@@ -86,7 +85,7 @@ export default function HomePage() {
           </div>
           <div className="text-center mt-6">
             <Link href="/about" className="text-sm text-muted hover:text-accent transition-colors inline-flex items-center gap-1">
-              See full skill set <ArrowRight size={13} />
+              Ver habilidades completas <ArrowRight size={13} />
             </Link>
           </div>
         </div>
@@ -97,11 +96,11 @@ export default function HomePage() {
         <div className="max-w-6xl mx-auto px-6">
           <AnimatedSection className="flex items-end justify-between mb-10 flex-wrap gap-4">
             <div>
-              <span className="chip mb-3 inline-block">Experience</span>
-              <h2 className="text-4xl font-black tracking-tighter text-ink">Recent Roles</h2>
+              <span className="chip mb-3 inline-block">Experiência</span>
+              <h2 className="text-4xl font-black tracking-tighter text-ink">Cargos Recentes</h2>
             </div>
             <Link href="/career" className="inline-flex items-center gap-2 text-sm text-muted hover:text-accent transition-colors">
-              Full timeline <ArrowRight size={13} />
+              Timeline completa <ArrowRight size={13} />
             </Link>
           </AnimatedSection>
 
@@ -141,11 +140,11 @@ export default function HomePage() {
         <div className="max-w-6xl mx-auto px-6">
           <AnimatedSection className="flex items-end justify-between mb-10 flex-wrap gap-4">
             <div>
-              <span className="chip mb-3 inline-block">Writing</span>
-              <h2 className="text-4xl font-black tracking-tighter text-ink">Latest Articles</h2>
+              <span className="chip mb-3 inline-block">Escrita</span>
+              <h2 className="text-4xl font-black tracking-tighter text-ink">Últimos Artigos</h2>
             </div>
             <Link href="/blog" className="inline-flex items-center gap-2 text-sm text-muted hover:text-accent transition-colors">
-              All articles <ArrowRight size={13} />
+              Todos os artigos <ArrowRight size={13} />
             </Link>
           </AnimatedSection>
 
@@ -184,39 +183,30 @@ export default function HomePage() {
               <div className="absolute inset-0 opacity-10"
                 style={{ background: "radial-gradient(ellipse at center, #00d4ff 0%, transparent 70%)" }} />
               <div className="relative z-10">
-                <span className="chip mb-5 inline-block">Open to Opportunities</span>
+                <span className="chip mb-5 inline-block">Aberto a Oportunidades</span>
                 <h2 className="text-4xl md:text-5xl font-black tracking-tighter text-ink mb-4">
-                  Let&apos;s Build Something
-                  <span className="gradient-text"> Together</span>
+                  Vamos Construir Algo
+                  <span className="gradient-text"> Juntos</span>
                 </h2>
                 <p className="text-muted max-w-lg mx-auto mb-8 leading-relaxed">
-                  Senior Python engineering, data architecture, or technical leadership roles.
-                  Remote-first, internationally experienced.
+                  Posições de desenvolvedor full-stack, backend Java/Spring Boot ou mobile Flutter.
+                  Aberto a trabalho remoto ou presencial em Salvador.
                 </p>
                 <div className="flex flex-wrap items-center justify-center gap-4">
                   <a
-                    href="mailto:eduardolucas40@gmail.com"
+                    href="mailto:fernn65@hotmail.com"
                     className="px-8 py-3.5 bg-accent text-bg font-semibold rounded hover:bg-accent-dim transition-colors inline-flex items-center gap-2"
                   >
-                    Get In Touch <ArrowRight size={15} />
+                    Entrar em Contato <ArrowRight size={15} />
                   </a>
                   <a
-                    href="https://linkedin.com/in/eduardolucas40"
+                    href="https://linkedin.com/in/fernandoaugusto-gnoatto"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 px-8 py-3.5 glass border border-white/10 text-ink font-semibold rounded hover:border-accent/40 hover:text-accent transition-all"
                   >
                     <LinkedInIcon size={16} />
                     LinkedIn
-                  </a>
-                  <a
-                    href="https://github.com/Eduardo-Lucas"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-8 py-3.5 glass border border-white/10 text-ink font-semibold rounded hover:border-accent/40 hover:text-accent transition-all"
-                  >
-                    <GitHubIcon size={16} />
-                    GitHub
                   </a>
                 </div>
               </div>

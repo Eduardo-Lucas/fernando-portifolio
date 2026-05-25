@@ -4,8 +4,8 @@ import { blogPosts } from "@/data/blog";
 import { Calendar, Clock, ArrowRight } from "lucide-react";
 
 export const metadata = {
-  title: "Blog – Eduardo Lucas",
-  description: "Articles on Python, Django, data architecture, and enterprise software by Eduardo Lucas.",
+  title: "Blog – Fernando Gnoatto",
+  description: "Artigos sobre Java, Spring Boot, Flutter e desenvolvimento de software enterprise por Fernando Gnoatto.",
 };
 
 export default function BlogPage() {
@@ -18,14 +18,14 @@ export default function BlogPage() {
 
         {/* Header */}
         <AnimatedSection className="mb-16 text-center">
-          <span className="chip mb-4 inline-block">Writing</span>
+          <span className="chip mb-4 inline-block">Escrita</span>
           <h1 className="text-5xl md:text-6xl font-black tracking-tighter mb-6">
-            <span className="text-ink">The</span>{" "}
+            <span className="text-ink">O</span>{" "}
             <span className="gradient-text">Blog</span>
           </h1>
           <p className="max-w-2xl mx-auto text-muted text-lg leading-relaxed">
-            Thoughts on Python engineering, data architecture, enterprise systems,
-            and 25+ years of lessons learned the hard way.
+            Pensamentos sobre Java, Spring Boot, Flutter, integrações empresariais
+            e lições aprendidas construindo software de produção.
           </p>
         </AnimatedSection>
 

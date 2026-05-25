@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { Mail } from "lucide-react";
 import LinkedInIcon from "@/components/LinkedInIcon";
-import GitHubIcon from "@/components/GitHubIcon";
 
 export default function Footer() {
   return (
@@ -11,10 +10,10 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <Link href="/" className="text-ink font-semibold">
-              Eduardo<span className="text-accent">.</span>
+              Fernando<span className="text-accent">.</span>
             </Link>
             <p className="text-muted text-sm mt-1">
-              Senior Python Engineer · Data Architect · São Paulo, Brazil
+              Full-stack Developer · Java · Spring Boot · Flutter · Salvador, Brasil
             </p>
           </div>
 
@@ -39,7 +38,7 @@ export default function Footer() {
           {/* Social */}
           <div className="flex items-center gap-4">
             <a
-              href="https://linkedin.com/in/eduardolucas40"
+              href="https://linkedin.com/in/fernandoaugusto-gnoatto"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
@@ -48,16 +47,7 @@ export default function Footer() {
               <LinkedInIcon size={18} />
             </a>
             <a
-              href="https://github.com/Eduardo-Lucas"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="GitHub"
-              className="text-muted hover:text-accent transition-colors"
-            >
-              <GitHubIcon size={18} />
-            </a>
-            <a
-              href="mailto:eduardolucas40@gmail.com"
+              href="mailto:fernn65@hotmail.com"
               aria-label="Email"
               className="text-muted hover:text-accent transition-colors"
             >
@@ -68,7 +58,7 @@ export default function Footer() {
 
         <div className="mt-8 pt-6 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-3">
           <p className="text-muted2 text-xs">
-            © {new Date().getFullYear()} Eduardo Lucas. All rights reserved.
+            © {new Date().getFullYear()} Fernando Gnoatto. Todos os direitos reservados.
           </p>
           <p className="text-muted2 text-xs font-mono">
             Built with Next.js · Deployed locally

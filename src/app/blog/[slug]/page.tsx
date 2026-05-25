@@ -3,7 +3,6 @@ import Link from "next/link";
 import { blogPosts } from "@/data/blog";
 import { Calendar, Clock, ArrowLeft, Tag, ExternalLink } from "lucide-react";
 import LinkedInIcon from "@/components/LinkedInIcon";
-import GitHubIcon from "@/components/GitHubIcon";
 
 export async function generateStaticParams() {
   return blogPosts.map((p) => ({ slug: p.slug }));
@@ -14,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = blogPosts.find((p) => p.slug === slug);
   if (!post) return {};
   return {
-    title: `${post.title} – Eduardo Lucas`,
+    title: `${post.title} – Fernando Gnoatto`,
     description: post.excerpt,
   };
 }
@@ -112,23 +111,19 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         {/* Author card */}
         <div className="mt-16 glass rounded-2xl p-7 flex items-center gap-5">
           <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-accent/30 to-violet/30 border border-white/10 flex items-center justify-center flex-shrink-0">
-            <span className="text-xl font-black gradient-text">EL</span>
+            <span className="text-xl font-black gradient-text">FG</span>
           </div>
           <div>
-            <p className="text-ink font-bold">Eduardo Lucas</p>
+            <p className="text-ink font-bold">Fernando Gnoatto</p>
             <p className="text-muted text-sm mt-0.5">
-              Senior Python/Django Developer · Data Architect · 25+ years in enterprise IT
+              Full-stack Developer · Java · Spring Boot · Flutter · Salvador, Brasil
             </p>
             <div className="flex gap-4 mt-2">
-              <a href="https://linkedin.com/in/eduardolucas40" target="_blank" rel="noopener noreferrer"
+              <a href="https://linkedin.com/in/fernandoaugusto-gnoatto" target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 text-xs text-accent hover:underline">
                 <LinkedInIcon size={12} />LinkedIn
               </a>
-              <a href="https://github.com/Eduardo-Lucas" target="_blank" rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs text-accent hover:underline">
-                <GitHubIcon size={12} />GitHub
-              </a>
-              <a href="mailto:eduardolucas40@gmail.com" className="text-xs text-accent hover:underline">Email</a>
+              <a href="mailto:fernn65@hotmail.com" className="text-xs text-accent hover:underline">Email</a>
             </div>
           </div>
         </div>

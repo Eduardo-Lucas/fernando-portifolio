@@ -3,8 +3,8 @@ import { experience } from "@/data/experience";
 import { MapPin, Calendar, Briefcase } from "lucide-react";
 
 export const metadata = {
-  title: "Career – Eduardo Lucas",
-  description: "25+ years of enterprise IT experience across Brazil, USA, and beyond.",
+  title: "Carreira – Fernando Gnoatto",
+  description: "Trajetória profissional de Fernando Gnoatto: de suporte técnico a desenvolvedor sênior em Java, Spring Boot e Flutter.",
 };
 
 export default function CareerPage() {
@@ -14,14 +14,15 @@ export default function CareerPage() {
 
         {/* Header */}
         <AnimatedSection className="mb-16 text-center">
-          <span className="chip mb-4 inline-block">25+ Years</span>
+          <span className="chip mb-4 inline-block">Desde 2022</span>
           <h1 className="text-5xl md:text-6xl font-black tracking-tighter mb-6">
-            <span className="text-ink">Career</span>{" "}
-            <span className="gradient-text">Journey</span>
+            <span className="text-ink">Trajetória</span>{" "}
+            <span className="gradient-text">Profissional</span>
           </h1>
           <p className="max-w-2xl mx-auto text-muted text-lg leading-relaxed">
-            From ZIM databases in 1989 to cloud-native Python architectures today —
-            a career built on continuous reinvention and enterprise impact.
+            De suporte técnico B2B em 2022 a Analista Desenvolvedor Sênior em uma empresa
+            do Grupo Edson Queiroz — uma carreira construída com consistência, aprendizado
+            acelerado e entrega real de valor.
           </p>
         </AnimatedSection>
 
@@ -105,16 +106,16 @@ export default function CareerPage() {
         <AnimatedSection className="mt-20 text-center">
           <div className="glass rounded-2xl p-10 max-w-xl mx-auto">
             <Briefcase size={32} className="text-accent mx-auto mb-4" />
-            <h2 className="text-2xl font-bold text-ink mb-3">Open to New Challenges</h2>
+            <h2 className="text-2xl font-bold text-ink mb-3">Aberto a Novos Desafios</h2>
             <p className="text-muted mb-6 text-sm leading-relaxed">
-              Senior roles in Python/Django engineering, data architecture, or technical leadership.
-              Remote-friendly, internationally experienced.
+              Posições de desenvolvedor full-stack, backend Java/Spring Boot ou mobile Flutter.
+              Aberto a trabalho remoto ou presencial em Salvador.
             </p>
             <a
-              href="mailto:eduardolucas40@gmail.com"
+              href="mailto:fernn65@hotmail.com"
               className="inline-flex items-center gap-2 px-6 py-3 bg-accent text-bg font-semibold rounded hover:bg-accent-dim transition-colors"
             >
-              Get In Touch
+              Entrar em Contato
             </a>
           </div>
         </AnimatedSection>
@@ -137,9 +138,12 @@ function ExperienceCard({
           <div className="flex items-center gap-2 flex-wrap">
             <h3 className="text-ink font-bold text-sm">{exp.company}</h3>
             {exp.current && (
-              <span className="chip text-[10px] py-0">Current</span>
+              <span className="chip text-[10px] py-0">Atual</span>
             )}
           </div>
+          {exp.companyDetail && (
+            <p className="text-muted2 text-xs mt-0.5">{exp.companyDetail}</p>
+          )}
           <p className="text-accent text-sm font-medium mt-0.5">{exp.role}</p>
         </div>
       </div>

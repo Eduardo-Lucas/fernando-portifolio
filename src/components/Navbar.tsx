@@ -40,11 +40,11 @@ export default function Navbar() {
             <div className="absolute inset-0 rounded bg-accent/20 border border-accent/40 group-hover:border-accent/80 transition-colors duration-300" />
             <div className="absolute inset-1 rounded bg-accent/30" />
             <span className="absolute inset-0 flex items-center justify-center text-accent text-xs font-black font-mono">
-              EL
+              FG
             </span>
           </div>
           <span className="font-semibold text-ink tracking-tight">
-            Eduardo<span className="text-accent">.</span>
+            Fernando<span className="text-accent">.</span>
           </span>
         </Link>
 
@@ -76,10 +76,10 @@ export default function Navbar() {
         <div className="hidden md:flex items-center gap-3">
           <ThemeToggle />
           <a
-            href="mailto:eduardolucas40@gmail.com"
+            href="mailto:fernn65@hotmail.com"
             className="px-4 py-2 text-sm font-semibold text-bg bg-accent rounded hover:bg-accent-dim transition-colors duration-200"
           >
-            Hire Me
+            Contato
           </a>
         </div>
 

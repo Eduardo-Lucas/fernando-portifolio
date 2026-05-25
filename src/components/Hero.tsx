@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { ArrowRight, ChevronDown } from "lucide-react";
 
-const WORDS = ["Data Architect", "Python Engineer", "Django Expert", "ERP Modernizer", "AI Enthusiast"];
+const WORDS = ["Full-stack Developer", "Java & Spring Boot", "Flutter Developer", "Backend Engineer", "System Integrator"];
 
 export default function Hero() {
   const wordRef = useRef<HTMLSpanElement>(null);
@@ -66,15 +66,15 @@ export default function Hero() {
         <div className="inline-flex items-center gap-2 mb-8 px-4 py-2 rounded-full glass border border-accent/20">
           <span className="w-2 h-2 rounded-full bg-accent animate-pulse-glow" />
           <span className="text-xs font-mono text-accent tracking-widest uppercase">
-            Available for Senior Roles
+            Open to New Opportunities
           </span>
         </div>
 
         {/* Name */}
         <h1 className="text-6xl md:text-8xl font-black tracking-tighter leading-none mb-4">
-          <span className="text-ink">Eduardo</span>
+          <span className="text-ink">Fernando</span>
           <br />
-          <span className="gradient-text">Lucas</span>
+          <span className="gradient-text">Gnoatto</span>
         </h1>
 
         {/* Typewriter */}
@@ -87,19 +87,19 @@ export default function Hero() {
 
         {/* Summary */}
         <p className="max-w-2xl mx-auto text-muted text-lg leading-relaxed mb-10">
-          Senior Python/Django Developer with{" "}
-          <span className="text-ink font-semibold">25+ years in enterprise IT</span>.
-          I build scalable, data-driven systems that modernise ERP, streamline operations,
-          and drive measurable business value.
+          Full-stack Developer especializado em{" "}
+          <span className="text-ink font-semibold">Java · Spring Boot · Flutter</span>.
+          Construo sistemas enterprise robustos, integro soluções complexas e entrego
+          software de alta qualidade em produção.
         </p>
 
         {/* Stats row */}
         <div className="flex flex-wrap items-center justify-center gap-8 mb-12">
           {[
-            { value: "25+", label: "Years in IT" },
-            { value: "10+", label: "Years in Python" },
-            { value: "5", label: "Continents" },
-            { value: "∞", label: "Curiosity" },
+            { value: "4+", label: "Anos de Experiência" },
+            { value: "3", label: "Stacks Dominadas" },
+            { value: "2", label: "Empresas de Grande Porte" },
+            { value: "∞", label: "Vontade de Evoluir" },
           ].map((s) => (
             <div key={s.label} className="text-center">
               <div className="text-3xl font-black gradient-text">{s.value}</div>
@@ -114,14 +114,14 @@ export default function Hero() {
             href="/career"
             className="group inline-flex items-center gap-2 px-7 py-3.5 bg-accent text-bg font-semibold rounded hover:bg-accent-dim transition-colors duration-200"
           >
-            View My Career
+            Minha Trajetória
             <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
           </Link>
           <Link
-            href="/blog"
+            href="/about"
             className="inline-flex items-center gap-2 px-7 py-3.5 glass border border-white/10 text-ink font-semibold rounded hover:border-accent/40 hover:text-accent transition-all duration-200"
           >
-            Read My Blog
+            Sobre Mim
           </Link>
         </div>
       </div>
